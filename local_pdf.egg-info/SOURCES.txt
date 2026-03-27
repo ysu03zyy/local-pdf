@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+local_pdf/__init__.py
+local_pdf/ai_utils.py
+local_pdf/main.py
+local_pdf/pdf_utils.py
+local_pdf.egg-info/PKG-INFO
+local_pdf.egg-info/SOURCES.txt
+local_pdf.egg-info/dependency_links.txt
+local_pdf.egg-info/entry_points.txt
+local_pdf.egg-info/requires.txt
+local_pdf.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+[console_scripts]
+local-pdf = local_pdf.main:app

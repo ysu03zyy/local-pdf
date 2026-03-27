@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-pdf"
+version = "0.1.0"
+description = "A CLI tool that adds AI-generated pages to existing PDFs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ysu03zyy" }
+]
+dependencies = [
+  "typer",
+  "pdf2image",
+  "pypdf",
+  "pytesseract",
+  "openai>=1.0.0",
+  "python-dotenv",
+  "Pillow"
+]
+
+[project.scripts]
+local-pdf = "local_pdf.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["local_pdf*"]
